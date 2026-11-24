@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+*.pth
+*.pt
+*.onnx
+RAF-DB/
+data/
+models/
+runs/
+output/
+.ultralytics/
+.DS_Store
+Thumbs.db

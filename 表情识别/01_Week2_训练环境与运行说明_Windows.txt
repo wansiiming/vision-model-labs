@@ -1,0 +1,74 @@
+Week2 训练环境与运行说明（Windows CMD / PyCharm Terminal）
+
+一、推荐放置位置
+
+将 Week2_toolkit 解压到：
+
+vision-prac\week2_toolkit
+
+项目结构建议：
+
+vision-prac\
+  data\
+  RAF-DB\
+  week1_toolkit\
+  week2_toolkit\
+  Yolo\
+
+二、进入环境
+
+打开 PyCharm Terminal，确认终端类型为 cmd.exe，然后执行：
+
+conda activate retinaface_arcface
+cd /d 你的地址+\vision-prac\week2_toolkit
+
+三、检查环境
+
+python week2_0_check_env.py --show-config
+
+四、准备 RAF-DB
+
+python week2_1_prepare_rafdb.py --clean
+
+五、训练基础模型
+
+课堂短流程：
+python week2_2_train_rafdb.py --epochs 5 --batch-size 32
+
+正式训练：
+python week2_2_train_rafdb.py --epochs 20 --batch-size 32 --strong-aug
+
+显存不足时：
+python week2_2_train_rafdb.py --epochs 20 --batch-size 16 --strong-aug
+
+六、评估模型
+
+python week2_3_evaluate.py --split test
+
+七、绘制训练曲线
+
+python week2_7_visualize_train_log.py
+
+八、准备学生数据
+
+默认衔接 Week1：
+python week2_5_prepare_student_dataset.py --input ..\data\week1_output\05_dataset --clean
+
+指定小组目录：
+python week2_5_prepare_student_dataset.py --input ..\data\第一组_表情数据 --clean
+
+九、迁移学习微调
+
+python week2_6_finetune_student.py --epochs 10 --freeze-epochs 3 --batch-size 16 --strong-aug
+
+十、预测图片
+
+python week2_4_predict_image.py --input ..\data\week1_output\05_dataset\test
+
+十一、路径识别异常时
+
+如果脚本没有识别到项目根目录，可先执行：
+
+set VISION_PRAC_ROOT=E:\工程\QQ工作文件下载\2026春 上课\[20252011]视觉模型应用开发13-16周\vision-prac
+
+然后再次运行脚本。
