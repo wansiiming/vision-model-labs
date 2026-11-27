@@ -47,6 +47,12 @@ python yolo.py
 
 运行前按脚本里的路径准备数据集和权重。
 
+训练完成后用 `表情识别/week2_7_visualize_train_log.py` 把日志画成准确率/损失曲线：
+
+```bash
+python week2_7_visualize_train_log.py
+```
+
 ## 数据与权重
 
 - RAF-DB、YOLO 权重、训练输出均未上传
