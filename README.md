@@ -1,5 +1,8 @@
 # 视觉模型实验：YOLO、表情识别与 ResNet 微调
 
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 视觉模型应用开发实训中的三个子实验，覆盖目标检测、表情分类和预训练模型微调。
 
 ## 子项目
@@ -58,6 +61,12 @@ python week2_7_visualize_train_log.py
 - RAF-DB、YOLO 权重、训练输出均未上传
 - 仓库只保留代码和说明，避免体积过大
 - 需要复现时按脚本顶部注释准备数据目录
+
+## 局限与后续
+
+- 三个子项目都是课程实验，脚本按周次命名，没有统一的工程结构
+- 训练输出、权重、数据集未上传，指标无法复现，因此 README 不列准确率数字
+- 后续计划把表情识别一条线抽成 `data / model / train / infer`，补齐单测后再单独建仓库
 
 ## 说明
 
